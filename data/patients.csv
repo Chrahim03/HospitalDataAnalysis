@@ -1,0 +1,7 @@
+PatientID,Age,Sex,BloodPressure,Cholesterol,Diagnosis
+1,45,M,120,190,Normal
+2,60,F,135,210,High Cholesterol
+3,52,M,140,230,Hypertension
+4,37,F,110,170,Normal
+5,41,M,125,180,Normal
+6,70,F,150,250,High Cholesterol
